@@ -22,28 +22,28 @@ export const siteContent = {
   //  1. 导航栏 & 品牌信息
   // ──────────────────────────────────────────────
   brand: {
-    name: "Lorenzo",              // 你的名字（显示在导航栏左上角）
-    tagline: "International Business Development",  // 副标题
+    name: "Lorenzo Piao",              // 你的名字（显示在导航栏左上角）
+    tagline: "International Business Development · Market Intelligence · AI",  // 副标题
   },
 
   // ──────────────────────────────────────────────
   //  2. 首页 Hero 区域
   // ──────────────────────────────────────────────
   hero: {
-    greeting: "HELLO, WORLD",     // 问候语上方的小字
-    name: "Lorenzo",              // 大标题中的名字
-    tagline: "Driving global business growth through strategic partnerships, data-driven insights, and AI-powered productivity.",
+    greeting: "Helping Businesses Grow Beyond Borders",     // 问候语上方的小字
+    name: "Lorenzo Piao",              // 大标题中的名字
+    tagline: "Helping companies discover new markets, build strategic partnerships, and accelerate international growth through market intelligence and AI.",
     available: true,              // 是否显示"Available for new opportunities"状态
-    availableText: "Available for new opportunities",
+    availableText: "Open to Consulting & Partnerships",
     skills: [
       { label: "International Business Development", icon: "🌍" },
-      { label: "B2B Sales", icon: "🤝" },
-      { label: "Market Research", icon: "📊" },
-      { label: "Business Strategy", icon: "🎯" },
-      { label: "AI Productivity", icon: "🤖" },
+      { label: "Distributor & Partner Development", icon: "🤝" },
+      { label: "Market Intelligence", icon: "📊" },
+      { label: "Go-to-Market Strategy", icon: "🚀" },
+      { label: "AI for Business Growth", icon: "🤖" },
     ],
-    primaryButton: "Let's Connect",   // 主按钮文字
-    secondaryButton: "Learn More",    // 次按钮文字
+    primaryButton: "Work With Me",   // 主按钮文字
+    secondaryButton: "How I Work",    // 次按钮文字
   },
 
   // ──────────────────────────────────────────────
@@ -51,26 +51,26 @@ export const siteContent = {
   // ──────────────────────────────────────────────
   about: {
     eyebrow: "About Me",
-    title: "Global Business Development Professional",
-    subtitle: "Bridging markets, cultures, and technologies to create sustainable business growth worldwide.",
+    title: "International Business Development Specialist",
+    subtitle: "Helping companies discover opportunities, build partnerships, and grow across international markets.",
     stats: [
-      { number: 8,  suffix: "+", label: "Years in International Trade", icon: "🏢" },
-      { number: 30, suffix: "+", label: "Countries Covered",            icon: "🌏" },
-      { number: 200, suffix: "+", label: "Business Partners",           icon: "🤝" },
-      { number: 50, suffix: "+", label: "Deals Closed",                 icon: "📋" },
+      { number: 01,  suffix: "", label: "International Business Development", icon: "🌍" },
+      { number: 02, suffix: "", label: "Market Intelligence",            icon: "📊" },
+      { number: 03, suffix: "", label: "Cross-Cultural Communication",           icon: "🤝" },
+      { number: 04, suffix: "", label: "AI-Powered Workflows",                 icon: "📋" },
     ],
-    storyTitle: "My Story",
+    storyTitle: "My Journey",
     story: [
-      "With extensive experience in international business development, I specialize in connecting companies with global opportunities. My approach combines traditional relationship-building with cutting-edge AI tools to deliver measurable results.",
-      "I've worked across diverse industries and markets, from technology and manufacturing to consumer goods, helping businesses navigate complex international landscapes. I believe that in today's interconnected world, the right strategy combined with the right technology can unlock unprecedented growth.",
-      "When I'm not closing deals or analyzing markets, I'm exploring how AI can transform business development workflows — from automated lead research to intelligent market intelligence dashboards.",
+      "I didn't begin my career in business—I began by studying people, languages, and cultures. Living in Italy gave me more than language skills; it taught me how trust is built across cultures and how communication shapes every successful partnership.",
+      "Today, I work in international business development, helping companies identify opportunities, understand markets, and build long-term partnerships. My experience in the MedTech industry has strengthened my ability to analyze companies, research markets, and connect businesses across borders.",
+      "I'm passionate about combining business development with artificial intelligence. Every day, I explore how AI can improve market research, competitor analysis, partner discovery, and productivity—building smarter systems that help businesses grow internationally.",
     ],
     expertiseTitle: "Core Expertise",
     expertise: [
-      { area: "B2B & B2C Sales Strategy", desc: "End-to-end sales cycle management for both enterprise and consumer markets." },
-      { area: "Market Entry & Expansion", desc: "Strategic planning for entering new international markets with localized approaches." },
-      { area: "Partner Ecosystem Building", desc: "Identifying, nurturing, and managing strategic partnerships across borders." },
-      { area: "AI-Driven Business Intelligence", desc: "Leveraging AI tools for market analysis, lead generation, and workflow automation." },
+      { area: "International Business Development", desc: "Developing international partnerships and identifying growth opportunities across global markets." },
+      { area: "Market Intelligence", desc: "Researching industries, competitors, and target companies to support better business decisions." },
+      { area: "Distributor & Partner Development", desc: "Finding, evaluating, and building long-term relationships with distributors and strategic partners." },
+      { area: "AI for Business Development", desc: "Applying AI tools to automate research, improve productivity, and enhance business development workflows." },
     ],
   },
 
@@ -79,56 +79,56 @@ export const siteContent = {
   // ──────────────────────────────────────────────
   blog: {
     eyebrow: "Blog",
-    title: "Insights & Field Notes",
-    subtitle: "Practical insights on international business development, sales strategy, and the AI tools shaping the future of BD.",
+    title: "Insights on Global Business Development",
+    subtitle: "Thoughts, research, and practical frameworks on international business development, market intelligence, AI, and global market expansion.",
     posts: [
       {
-        title: "Building a Global B2B Pipeline from Scratch",
-        category: "Business Development",
-        date: "Jul 2026",
+        title: "How I Research International Markets Before Contacting Any Customer",
+        category: "Market Intelligence",
+        date: "Coming Soon",
         readTime: "8 min",
-        excerpt: "A practical framework for identifying, qualifying, and converting international B2B leads into long-term partnerships.",
-        tag: "B2B",
-      },
-      {
-        title: "Cross-Cultural Negotiation: What Actually Works",
-        category: "Sales Strategy",
-        date: "Jun 2026",
-        readTime: "6 min",
-        excerpt: "Lessons learned from negotiating deals across 30+ countries — the unspoken rules that make or break agreements.",
-        tag: "Strategy",
-      },
-      {
-        title: "The Shift from 2B to 2B+2C: A Hybrid Playbook",
-        category: "Business Strategy",
-        date: "May 2026",
-        readTime: "10 min",
-        excerpt: "How to expand a B2B business into B2C without diluting your brand or overextending your resources.",
-        tag: "Growth",
-      },
-      {
-        title: "5 AI Tools That Cut My BD Research Time by 70%",
-        category: "AI Productivity",
-        date: "Apr 2026",
-        readTime: "7 min",
-        excerpt: "The exact AI tools and workflows I use daily for lead enrichment, competitive analysis, and outreach personalization.",
-        tag: "AI",
-      },
-      {
-        title: "Market Entry Strategy: ASEAN Edition",
-        category: "Market Research",
-        date: "Mar 2026",
-        readTime: "12 min",
-        excerpt: "A deep dive into entering Southeast Asian markets — regulatory landscapes, cultural nuances, and partnership models.",
+        excerpt: "The exact framework I use to understand a new market, identify opportunities, analyze competitors, and prioritize target companies before starting business development.",
         tag: "Research",
       },
       {
-        title: "Why Your Outreach Emails Are Failing (And How to Fix Them)",
-        category: "Sales Strategy",
-        date: "Feb 2026",
-        readTime: "5 min",
-        excerpt: "The common mistakes killing your cold outreach response rates, with templates that actually get replies.",
-        tag: "Outreach",
+        title: "Finding the Right Distributor: My Evaluation Framework",
+        category: "Business Development",
+        date: "Coming Soon",
+        readTime: "10 min",
+        excerpt: "Not every distributor is a good partner. Here's the checklist I use to evaluate potential distributors before making first contact.",
+        tag: "Partners",
+      },
+      {
+        title: "How AI Changed My Business Development Workflow",
+        category: "AI for BD",
+        date: "Coming Soon",
+        readTime: "7 min",
+        excerpt: "How I combine ChatGPT, automation, and structured research to save hours every day while improving the quality of business development.",
+        tag: "AI",
+      },
+      {
+        title: "Inside the European MedTech Market",
+        category: "MedTech",
+        date: "Coming Soon",
+        readTime: "12 min",
+        excerpt: "Lessons from researching medical device companies, distributors, and healthcare markets across Europe.",
+        tag: "MedTech",
+      },
+      {
+        title: "What Makes a Great Company Analysis?",
+        category: "Company Analysis",
+        date: "Coming Soon",
+        readTime: "9 min",
+        excerpt: "A practical guide to analyzing target companies, understanding their strengths, and identifying business opportunities.",
+        tag: "Analysis",
+      },
+      {
+        title: "Why Most International Expansion Fails Before It Starts",
+        category: "Strategy",
+        date: "Coming Soon",
+        readTime: "11 min",
+        excerpt: "International expansion isn't just about finding customers. It starts with understanding markets, building trust, and choosing the right partners.",
+        tag: "Strategy",
       },
     ],
   },
@@ -243,9 +243,9 @@ export const siteContent = {
     title: "Let's Build Something Global",
     subtitle: "Whether you're looking to expand into new markets, need a BD partner, or want to talk AI tools — I'd love to hear from you.",
     info: [
-      { icon: "📧", label: "Email", value: "lorenzo@bd-global.com", href: "mailto:lorenzo@bd-global.com" },
-      { icon: "💼", label: "LinkedIn", value: "linkedin.com/in/lorenzo-bd", href: "#" },
-      { icon: "📱", label: "WhatsApp", value: "+1 (555) 123-4567", href: "#" },
+      { icon: "📧", label: "Email", value: "lorenzopiao126@gmail.com", href: "mailto:lorenzo@bd-global.com" },
+      { icon: "💼", label: "LinkedIn", value: "https://www.linkedin.com/in/lorenzo-piao-634749391/", href: "#" },
+      { icon: "📱", label: "WhatsApp", value: "+86 18601442770", href: "#" },
       { icon: "🌐", label: "Time Zone", value: "UTC+8 · Available globally", href: null },
     ],
     availabilityTitle: "Currently Available",
