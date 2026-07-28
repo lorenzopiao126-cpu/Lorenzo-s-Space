@@ -54,10 +54,10 @@ export const siteContent = {
     title: "International Business Development Specialist",
     subtitle: "Helping companies discover opportunities, build partnerships, and grow across international markets.",
     stats: [
-      { number: 01,  suffix: "", label: "International Business Development", icon: "🌍" },
-      { number: 02, suffix: "", label: "Market Intelligence",            icon: "📊" },
-      { number: 03, suffix: "", label: "Cross-Cultural Communication",           icon: "🤝" },
-      { number: 04, suffix: "", label: "AI-Powered Workflows",                 icon: "📋" },
+      { number: 1,  suffix: "", label: "International Business Development", icon: "🌍" },
+      { number: 2, suffix: "", label: "Market Intelligence",            icon: "📊" },
+      { number: 3, suffix: "", label: "Cross-Cultural Communication",           icon: "🤝" },
+      { number: 4, suffix: "", label: "AI-Powered Workflows",                 icon: "📋" },
     ],
     storyTitle: "My Journey",
     story: [
